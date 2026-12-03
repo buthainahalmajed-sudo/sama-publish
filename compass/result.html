@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نتيجتك | بوصلة الأمان المالي</title>
+<link rel="stylesheet" href="style.css">
+<script>
+  // إذا انفتحت داخل إطار النموذج، انقل الصفحة كاملة لهذه النتيجة
+  if (window.top !== window.self) { try { window.top.location.href = location.href; } catch (e) {} }
+</script>
+</head>
+<body>
+<main class="wrap">
+  <section class="card" id="out"></section>
+  <footer>@buthainah_almajed</footer>
+</main>
+<script src="data.js"></script>
+<script>
+(function () {
+  var CTA_URL = "https://www.instagram.com/buthainah_almajed/";
+  var CTA_TEXT = "تابعيني على إنستقرام وخذي الخطوة الجاية";
+  var out = document.getElementById("out");
+  var d = null;
+  try { d = JSON.parse(localStorage.getItem("compass_result")); } catch (e) {}
+  if (!d || !d.r) {
+    out.innerHTML = '<h2>ما لقينا نتيجتك على هذا الجهاز</h2><p>افتحي الاختبار من نفس الجوال وجاوبي العبارات، وتظهر لك النتيجة مباشرة.</p>' +
+      '<a class="btn" href="index.html">ابدئي الاختبار</a>';
+    return;
+  }
+  var r = d.r, m = PATTERNS[r.main], s2 = PATTERNS[r.second], sc = r.scores;
+  var head = r.balanced
+    ? '<div class="tag">نمطك: متوازن</div><h1>تتكيفين <span class="hl">حسب الموقف</span></h1><p class="lead">أنماطك الأربعة متقاربة، وأقربها لك «' + m.name + '».</p>'
+    : r.dual
+    ? '<div class="tag">نمطك مزدوج</div><h1><span class="hl">' + m.name + '</span><br>+ ' + s2.name + '</h1>'
+    : '<div class="tag">نمطك' + (r.veryClear ? ' (واضح جدًا)' : '') + '</div><h1><span class="hl">' + m.name + '</span></h1><p>النمط ' + m.dir + '</p>';
+
+  var cells = ["N", "S", "E", "W"].map(function (k) {
+    return '<div class="' + (k === r.main ? "top" : "") + '">' + PATTERNS[k].name + ': ' + sc[k] + '/16</div>';
+  }).join("");
+
+  var combo = COMBOS[r.main + r.second];
+  out.innerHTML = head +
+    '<p>' + m.intro + '</p>' +
+    '<div class="scores">' + cells + '</div>' +
+    '<h3>علاقتك بالمال</h3><div class="box">' + m.money + '</div>' +
+    '<h3>نقاط قوتك</h3><p>' + m.strengths + '</p>' +
+    '<h3>انتبهي لـ</h3><p>' + m.watch + '</p>' +
+    '<h3>أول خطوة تناسبك</h3><div class="box">' + m.step + '</div>' +
+    (combo ? '<h3>مع نمطك المساند (' + s2.name + ')</h3><p>' + combo + '</p>' : '') +
+    '<div class="quote">«' + m.quote + '»</div>' +
+    '<p>اللي عندها نمطك مو ناقصها شي… ناقصها نظام يمشي مع طبيعتها، مو ضدها.</p>' +
+    '<a class="btn alt" href="' + CTA_URL + '">' + CTA_TEXT + '</a>' +
+    '<p class="note">البوصلة أداة تدريبية لفهم أسلوبك الشخصي، وليست تشخيصًا نفسيًا ولا توصية مالية أو استثمارية.</p>';
+})();
+</script>
+</body>
+</html>

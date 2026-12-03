@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بوصلة الأمان المالي | بثينة الماجد</title>
+<meta name="description" content="اختبار قصير من 16 عبارة يكشف نمطك في التعامل مع المال، وأول خطوة تناسبك.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+
+  <!-- البداية -->
+  <section id="intro" class="card">
+    <div class="tag">اختبار مجاني · دقيقتان</div>
+    <h1>بوصلة <span class="hl">الأمان المالي</span></h1>
+    <p class="lead">ليش وحدة تحوّش بسهولة، وثانية كل ما جمعت مبلغ راح؟<br>غالبًا الفرق مو في الراتب… الفرق في طريقتك أنتِ مع المال.</p>
+    <p>16 عبارة قصيرة. جاوبي بحسب ما أنتِ عليه فعلًا، مو بحسب ما تتمنين تكونين.</p>
+    <button class="btn" id="start">ابدئي الاختبار</button>
+    <p class="note">أداة تدريبية لفهم أسلوبك، وليست تشخيصًا ولا توصية مالية.</p>
+  </section>
+
+  <!-- الأسئلة -->
+  <section id="quiz" class="card hidden">
+    <div class="progress"><div id="bar"></div></div>
+    <div class="count" id="count"></div>
+    <h2 id="qtext"></h2>
+    <div class="opts" id="opts"></div>
+    <button class="back" id="back">رجوع</button>
+  </section>
+
+  <!-- النموذج -->
+  <section id="lead" class="card hidden">
+    <div class="tag">نتيجتك جاهزة ✓</div>
+    <h2>اكتبي اسمك ورقمك… وتظهر لك نتيجتك كاملة</h2>
+    <p>نمطك، وعلاقتك بالمال، وأول خطوة تناسبك أنتِ بالذات.</p>
+    <div id="formbox"></div>
+  </section>
+
+  <footer>@buthainah_almajed</footer>
+</main>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  var FORM = "https://api.leadconnectorhq.com/widget/form/EKUjxnwg8Jy7Vah3ICer";
+  var params = new URLSearchParams(location.search);
+  var src = params.get("src") || "direct";
+  var answers = [], i = 0;
+
+  function $(id) { return document.getElementById(id); }
+  function show(id) {
+    ["intro", "quiz", "lead"].forEach(function (s) { $(s).classList.toggle("hidden", s !== id); });
+    window.scrollTo(0, 0);
+  }
+
+  function render() {
+    var q = QUESTIONS[i];
+    $("count").textContent = "العبارة " + (i + 1) + " من " + QUESTIONS.length;
+    $("bar").style.width = (i / QUESTIONS.length * 100) + "%";
+    $("qtext").textContent = q.t;
+    $("back").style.visibility = i === 0 ? "hidden" : "visible";
+    var box = $("opts"); box.innerHTML = "";
+    SCALE.forEach(function (label, k) {
+      var b = document.createElement("button");
+      b.className = "opt" + (answers[i] === k + 1 ? " on" : "");
+      b.innerHTML = "<b>" + (k + 1) + "</b>" + label;
+      b.onclick = function () { pick(k + 1); };
+      box.appendChild(b);
+    });
+  }
+
+  function pick(v) {
+    answers[i] = v;
+    if (i < QUESTIONS.length - 1) { i++; setTimeout(render, 120); }
+    else finish();
+  }
+
+  function finish() {
+    var r = scoreAnswers(answers);
+    var m = PATTERNS[r.main], s2 = PATTERNS[r.second], sc = r.scores;
+    var data = { r: r, answers: answers, src: src, at: new Date().toISOString() };
+    try { localStorage.setItem("compass_result", JSON.stringify(data)); } catch (e) {}
+
+    var q = new URLSearchParams({
+      cm: m.dir + " - " + m.name,
+      cs: s2.dir + " - " + s2.name,
+      sc: "شمالي " + sc.N + " | جنوبي " + sc.S + " | شرقي " + sc.E + " | غربي " + sc.W + " | " + statusText(r),
+      ca: answers.join(","),
+      src: src
+    });
+    $("formbox").innerHTML =
+      '<iframe src="' + FORM + "?" + q.toString().replace(/\+/g, "%20") + '" id="ghl-form" title="بوصلة الأمان المالي" ' +
+      'style="width:100%;height:520px;border:none;border-radius:12px" scrolling="no"></iframe>';
+    var s = document.createElement("script");
+    s.src = "https://link.msgsndr.com/js/form_embed.js";
+    document.body.appendChild(s);
+    $("bar").style.width = "100%";
+    show("lead");
+  }
+
+  $("start").onclick = function () { show("quiz"); render(); };
+  $("back").onclick = function () { if (i > 0) { i--; render(); } };
+})();
+</script>
+</body>
+</html>
