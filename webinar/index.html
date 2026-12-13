@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خارطة أول 100 ألف ريال · ورشة مجانية مع بثينة الماجد</title>
+<meta name="description" content="ورشة مجانية مع بثينة الماجد: كيف تبنين أول 100 ألف ريال خلال سنة من دخلكِ. اختاري الموعد اللي يناسبكِ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@300;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf6f1;--sand:#e2d6ca;--ink:#141414;--muted:#6b6259;--gold1:#e2b78f;--gold2:#c9956a;--gold3:#a87449;--dark1:#3a2c20;--dark2:#181614;--green:#e9f5ec;--line:#ece2d8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.8;font-size:17px}
+h1,h2,h3,.kufi{font-family:"Noto Kufi Arabic",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+.dark{background:radial-gradient(120% 80% at 80% 0%,var(--dark1) 0%,var(--dark2) 50%,#0f0e0d 100%);color:#fff;border-radius:28px;padding:34px 24px;text-align:center}
+.card{background:var(--cream);border-radius:28px;padding:30px 22px;margin-top:16px}
+.pill{display:inline-block;font-size:13px;padding:4px 14px;border-radius:999px;background:rgba(226,183,143,.15);color:var(--gold1);border:1px solid rgba(226,183,143,.35)}
+.hero h1{font-weight:300;font-size:30px;line-height:1.5;margin:18px 0 6px}
+.hero h1 b{display:block;font-weight:800;font-size:46px;background:linear-gradient(135deg,var(--gold1),var(--gold2) 55%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-size:18px;opacity:.9}
+.badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0}
+.badges span{font-size:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:6px 14px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--gold1),var(--gold2) 55%,var(--gold3));color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:15px 34px;border-radius:999px;box-shadow:0 10px 30px rgba(168,116,73,.35);font-family:"Noto Kufi Arabic",sans-serif}
+.btn:hover{filter:brightness(1.05)}
+.note{font-size:14px;opacity:.75;margin-top:10px}
+.gift{margin:22px auto 0;max-width:520px;background:rgba(226,183,143,.1);border:1px dashed rgba(226,183,143,.45);border-radius:18px;padding:14px 16px;font-size:15px}
+.intro{margin-top:22px;font-size:16px;opacity:.9}
+nav.tabs{position:sticky;top:8px;z-index:9;background:#111;border-radius:16px;margin-top:16px;display:flex;overflow-x:auto;padding:6px;gap:4px;scrollbar-width:none}
+nav.tabs a{flex:1;white-space:nowrap;text-align:center;color:#bbb;text-decoration:none;font-size:14px;padding:9px 10px;border-radius:12px;border-top:3px solid #333;font-family:"Noto Kufi Arabic",sans-serif}
+nav.tabs a.on{color:#fff;border-top-color:var(--gold2)}
+.step{display:inline-flex;align-items:center;gap:8px;color:var(--gold3);font-size:14px;font-weight:600}
+.step i{font-style:normal;background:var(--gold2);color:#fff;border-radius:999px;padding:1px 9px;font-size:12px}
+h2{font-size:25px;line-height:1.6;margin:10px 0 16px}
+h2 em{font-style:normal;color:var(--gold3)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.stat{background:#fff;border-radius:18px;padding:16px 10px;text-align:center;border:1px solid var(--line)}
+.stat small{display:block;color:var(--muted);font-size:13px}
+.stat b{font-family:"Noto Kufi Arabic";font-size:32px}
+.stat.q{background:#111;color:#fff}
+.stat.q b{color:var(--gold1)}
+.next{display:block;text-align:center;margin-top:22px;color:var(--gold3);font-weight:600;text-decoration:none}
+.next::after{content:"↓";display:block}
+.list{list-style:none;display:grid;gap:12px;margin:12px 0}
+.list li{background:#fff;border-radius:18px;padding:16px 18px;border:1px solid var(--line)}
+.list li b{display:block;font-family:"Noto Kufi Arabic";font-size:17px;margin-bottom:4px}
+.list li p{color:var(--muted);font-size:15.5px}
+.why{background:#111;color:#fff;border-radius:20px;padding:18px;margin-top:14px}
+.why b{color:var(--gold1)}
+.phase{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:20px;padding:18px;border:1px solid var(--line);margin-bottom:12px}
+.phase .n{flex:none;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--gold1),var(--gold3));color:#fff;display:grid;place-items:center;font-family:"Noto Kufi Arabic";font-weight:800;font-size:20px}
+.phase small{color:var(--gold3);font-weight:700;letter-spacing:.5px}
+.phase h3{font-size:18px;margin:2px 0 4px}
+.phase p{color:var(--muted);font-size:15.5px}
+.learn li{padding-right:30px;position:relative}
+.learn li::before{content:"✦";position:absolute;right:12px;top:16px;color:var(--gold2)}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.diff div{background:#fff;border-radius:18px;padding:16px;border:1px solid var(--line)}
+.diff b{display:block;font-family:"Noto Kufi Arabic";font-size:16px;margin-bottom:6px}
+.diff p{color:var(--muted);font-size:15px}
+.vid{display:flex;align-items:center;gap:14px;background:#111;color:#fff;border-radius:20px;padding:14px 16px;text-decoration:none;margin-bottom:12px}
+.vid .play{flex:none;width:46px;height:46px;border-radius:999px;background:linear-gradient(135deg,var(--gold1),var(--gold3));display:grid;place-items:center;font-size:18px}
+.vid b{font-family:"Noto Kufi Arabic";display:block}
+.vid small{opacity:.75}
+.quote{background:#fff;border-radius:18px;padding:16px 18px;border-right:4px solid var(--gold2);margin-bottom:12px;font-size:15.5px}
+.quote.g{background:var(--green);border-right-color:#7cb48b}
+.quote .who{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+.quote strong{color:var(--gold3)}
+.disc{font-size:13px;color:var(--muted);margin-top:8px}
+.about{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.about img{width:130px;height:130px;object-fit:cover;border-radius:24px}
+.checks{list-style:none;margin-top:8px}
+.checks li{font-size:15.5px;margin:4px 0}
+.checks li::before{content:"✓ ";color:var(--gold3);font-weight:700}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.fit div{border-radius:18px;padding:16px;font-size:15px}
+.fit .y{background:var(--green)}
+.fit .n2{background:#f6e8e4}
+.fit b{display:block;font-family:"Noto Kufi Arabic";margin-bottom:4px}
+.start{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.start div{background:#fff;border-radius:18px;padding:14px;border:1px solid var(--line)}
+.start i{font-style:normal;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:999px;background:var(--gold2);color:#fff;font-weight:700;margin-left:6px}
+.start b{font-family:"Noto Kufi Arabic"}
+.start p{color:var(--muted);font-size:14.5px;margin-top:4px}
+.seat .formbox{background:#fff;border-radius:22px;padding:10px;margin-top:16px;color:var(--ink)}
+.seat iframe{width:100%;height:470px;border:0;display:block}
+.faq details{background:#fff;border-radius:16px;padding:14px 18px;margin-bottom:10px;border:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:700;font-family:"Noto Kufi Arabic";font-size:16px}
+.faq p{color:var(--muted);margin-top:8px;font-size:15.5px}
+.close{text-align:center}
+.close h2{color:#fff}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0 40px}
+@media(max-width:560px){.hero h1{font-size:24px}.hero h1 b{font-size:38px}.grid3{grid-template-columns:1fr 1fr}.grid3 .q{grid-column:1/-1}.diff,.fit,.start{grid-template-columns:1fr}h2{font-size:22px}body{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- الهيرو -->
+<header class="dark hero">
+  <span class="pill">ورشة مجانية مع بثينة الماجد · اختاري الموعد اللي يناسبكِ</span>
+  <h1>كيف تبنين أول<b>100 ألف ريال</b></h1>
+  <p class="sub">خلال سنة واحدة… من دخلكِ<br>سواء كان راتبًا شهريًا أو مبلغًا عندكِ</p>
+  <div class="badges"><span>مجانية بالكامل</span><span>بدون خبرة سابقة</span><span>تختارين يومكِ من 3 مواعيد</span></div>
+  <a class="btn" href="#seat">احجزي مقعدكِ المجاني ←</a>
+  <p class="note">التسجيل يأخذ 20 ثانية · يوصلكِ رابط الدخول على الإيميل والواتساب</p>
+  <div class="gift">🎁 <b>هدية الحضور:</b> دورة «كيف أكون مغناطيس للمال»، تنرسل لكِ في آخر الورشة. خليكِ معنا لين النهاية عشان توصلكِ.</div>
+  <p class="intro">لكل امرأة في السعودية تبي تبني أمانها المالي.<br>معي بترسمين خارطتكِ من 3 مراحل: توقفين تسرّب المال، وتبنين رأس مالكِ، وتبدئين تستثمرينه بخطوات واضحة ومدروسة.</p>
+</header>
+
+<nav class="tabs" id="tabs">
+  <a href="#calc" class="on">احسبيها</a><a href="#why">ليش؟</a><a href="#solution">الحل</a><a href="#different">وش يختلف؟</a><a href="#stories">قصصهن</a><a href="#about">مين بثينة؟</a><a href="#seat">مقعدكِ</a>
+</nav>
+
+<!-- 1 احسبيها -->
+<section class="card" id="calc">
+  <span class="step"><i>1 من 7</i> احسبيها</span>
+  <h2>كم راتب استلمتي من أول ما توظفتي… <em>وكم منه بقى لكِ؟</em></h2>
+  <div class="grid3">
+    <div class="stat"><small>بعد 5 سنوات</small><b>60</b><small>راتب</small></div>
+    <div class="stat"><small>بعد 10 سنوات</small><b>120</b><small>راتب</small></div>
+    <div class="stat q"><small style="color:#ccc">وكم منها صار رأس مال لكِ؟</small><b>؟</b></div>
+  </div>
+  <p>وإذا عندكِ مبلغ واقف في الحساب… كم سنة له واقف وما كبر؟<br>إذا الجواب «ولا شيء تقريبًا»، أنتِ مو لحالكِ.</p>
+  <a class="next" href="#why">طيب… ليش ما بقى منها شيء؟</a>
+</section>
+
+<!-- 2 ليش -->
+<section class="card" id="why">
+  <span class="step"><i>2 من 7</i> ليش؟</span>
+  <h2>تشتغلين وتتعبين… <em>وكل سنة بنفس النقطة؟</em></h2>
+  <ul class="list">
+    <li><b>الراتب يختفي قبل ما تستفيدين منه</b><p>فواتير ومصاريف والتزامات… ويروح شهر ورا شهر.</p></li>
+    <li><b>السنوات تمر ورأس مالكِ ما يكبر</b><p>عشرات الرواتب… وتعب السنين ما انعكس على وضعكِ.</p></li>
+    <li><b>تأجلين البداية كل مرة</b><p>تبين استثمارات تطمّنكِ… بس مو عارفة من وين تبدئين.</p></li>
+  </ul>
+  <div class="why">والسبب؟ مو إن دخلكِ قليل، ولا إنكِ ما تعرفين تدّخرين.<br><b>السبب إنه ما عندكِ خطة واضحة تحوّل دخلكِ إلى رأس مال يكبر شهر ورا شهر.</b></div>
+  <a class="next" href="#solution">طيب… وش أسهل حل؟</a>
+</section>
+
+<!-- 3 الحل -->
+<section class="card" id="solution">
+  <span class="step"><i>3 من 7</i> الحل · منهجية 3I's</span>
+  <h2>أسهل حل مو دخل أكبر… <em>أسهل حل ترتيب أذكى</em></h2>
+  <div class="phase"><div class="n">1</div><div><small>IMPROVE</small><h3>سيطري على دخلكِ</h3><p>تكتشفين وين تروح فلوسكِ، وتحددين المبلغ اللي تبدئين فيه بدون ما تضغطين على أساسياتكِ.</p></div></div>
+  <div class="phase"><div class="n">2</div><div><small>INCREASE</small><h3>ابني رأس مالكِ</h3><p>تحوّلين المبالغ الصغيرة إلى بداية رأس مال حقيقي، وتزيدين قدرتكِ على الادخار.</p></div></div>
+  <div class="phase"><div class="n">3</div><div><small>INVEST</small><h3>خلّي رأس مالكِ ينمو</h3><p>تتعرفين على الذهب والعقار والأسهم السعودية، وتفهمين مخاطر كل وحدة، وتختارين اللي يناسب أهدافكِ.</p></div></div>
+  <h3 class="kufi" style="margin:18px 0 4px">في الورشة بتكتشفين:</h3>
+  <ul class="list learn">
+    <li>الغلطة الصغيرة اللي تخلّي الراتب يختفي قبل نص الشهر… وأغلبنا نسويها بدون ما ننتبه.</li>
+    <li>ليش البداية بمبلغ صغير أذكى من انتظار «المبلغ الكبير»… وكيف تعرفين رقمكِ اللي تبدئين منه.</li>
+    <li>السؤال اللي تسألينه قبل أي فرصة استثمار… عشان ما تدخلين بقرار تندمين عليه.</li>
+    <li>كيف ترسمين خارطتكِ لأول 100 ألف ريال على دخلكِ أنتِ… مو على دخل غيركِ.</li>
+  </ul>
+  <a class="next" href="#different">طيب… وش اللي يختلف هنا؟</a>
+</section>
+
+<!-- 4 وش يختلف (من صفحة حمزة) -->
+<section class="card" id="different">
+  <span class="step"><i>4 من 7</i> وش اللي يختلف؟</span>
+  <h2>محتوى المال كثير… <em>وش اللي يختلف هنا؟</em></h2>
+  <div class="diff">
+    <div><b>تبدئين من دخل اليوم</b><p>مو مطلوب منكِ زيادة راتب ولا وظيفة ثانية ولا مدخرات سابقة… البداية من اللي تستلمينه الحين.</p></div>
+    <div><b>خارطة مترابطة… مو نصائح متفرقة</b><p>منهجية 3I's ترتّب لكِ وش تسوين أول وثاني وثالث، بدل ما تتشتتين بين ألف نصيحة.</p></div>
+    <div><b>من تجربة شخصية… مو نظريات</b><p>خلاصة تجربة بثينة الفعلية في الاستثمار بالذهب والعقار والأسهم السعودية.</p></div>
+    <div><b>مصممة للمرأة في السعودية</b><p>أمثلة وخيارات تناسب دخلكِ والتزاماتكِ والسوق السعودي… مو محتوى مترجم من سوق ثاني.</p></div>
+  </div>
+  <a class="next" href="#stories">طيب… فيه أحد جربها؟</a>
+</section>
+
+<!-- 5 قصصهن -->
+<section class="card" id="stories">
+  <span class="step"><i>5 من 7</i> قصصهن</span>
+  <h2>بدأوا من نفس مكانكِ… <em>وهذا اللي تغيّر</em></h2>
+  <a class="vid" href="https://youtu.be/7NJNoGsq3VI" target="_blank" rel="noopener"><span class="play">▶</span><span><b>فاطمة خليل</b><small>متقاعدة مبكرًا · من متدربات الماراثون</small></span></a>
+  <div class="quote">أول شهر راقبت مصروفي انصدمت… كنت أصرف أكثر من دخلي. اليوم ديني نزل من 20 ألف إلى 5 آلاف. لو تسأليني عن التجربة بكلمة وحدة؟ <strong>وضوح… كأن غطاء انشال عن عيوني.</strong><span class="who">فاطمة خليل · متدربة في الماراثون</span></div>
+  <div class="quote g">أكبر تغيير صار معي ما كان رقم في الحساب، كان راحتي النفسية. قبل كنت عايشة بتوتر على طول من الديون والالتزامات، وكنت أحس إن المال ضدي. <strong>اليوم فهمت المال… واختفى القلق.</strong><span class="who">متدربة في الماراثون</span></div>
+  <div class="quote g">أكثر شي فرق معي إني ما دخلت كذا… دخلت بخطة. <strong>وأول مرة أحس فلوسي فعلًا قاعدة تشتغل لي.</strong><span class="who">متدربة في الماراثون</span></div>
+  <a class="vid" href="https://youtu.be/xN_mO5PcFno" target="_blank" rel="noopener"><span class="play">▶</span><span><b>الكوتش نهى</b><small>شهادتها عن منهجية بثينة</small></span></a>
+  <p class="disc">تجارب شخصية، والنتائج تختلف من وحدة لثانية حسب التطبيق. الأسماء مخفية إلا بموافقة صاحبتها.</p>
+  <a class="next" href="#about">طيب… مين بثينة؟</a>
+</section>
+
+<!-- 6 مين بثينة -->
+<section class="card" id="about">
+  <span class="step"><i>6 من 7</i> مين بثينة؟</span>
+  <div class="about">
+    <img src="https://files.leadconnectorhq.com/file/6b01f39ed50d9db7964ecdd2/ws28-buthainah.webp" alt="بثينة الماجد">
+    <div><h2 style="margin:0">بثينة الماجد</h2><p style="color:var(--muted)">مؤسِّسة «سما النخبة للتدريب» · صاحبة منهجية 3I's</p>
+    <ul class="checks"><li>مستشارة مالية معتمدة من الغرفة التجارية</li><li>أكثر من 10 سنوات خبرة في الاستثمار: الذهب والعقار والأسهم السعودية</li><li>خبرة مهنية في كبرى الجهات في المملكة</li></ul></div>
+  </div>
+  <p style="margin-top:14px">أعرف إن بناء رأس المال مو مجرد أرقام… هو حلم كل وحدة تتعب وتبي تشوف ثمرة تعبها. ومن تجربتي الشخصية بسّطت الطريق في خطوات واضحة، وبشاركها معكِ في الورشة.</p>
+  <div class="fit">
+    <div class="y"><b>✔ الورشة لكِ إذا</b>عندكِ دخل ثابت من وظيفتكِ، سواء كنتِ سعودية أو مقيمة تشتغلين في السعودية، أو عندكِ مبلغ وما تدرين وش تسوين فيه.</div>
+    <div class="n2"><b>✖ مو لكِ الحين إذا</b>لسه في مرحلة «أفكر» وما تبين تبدئين الحين، أو ما عندكِ دخل ولا مبلغ تبدئين منه.</div>
+  </div>
+  <a class="next" href="#seat">جاهزة؟ مقعدكِ هنا</a>
+</section>
+
+<!-- 7 مقعدك -->
+<section class="dark seat" id="seat">
+  <span class="pill">7 من 7 · مقعدكِ المجاني</span>
+  <h2 style="color:#fff">أمانكِ المالي ما يبدأ بمبلغ كبير… <em style="color:var(--gold1)">يبدأ بقرار اليوم</em></h2>
+  <div class="start" style="text-align:right;color:var(--ink)">
+    <div><i>1</i><b>بدون خبرة</b><p>مو لازم تكون عندكِ خبرة سابقة في الاستثمار.</p></div>
+    <div><i>2</i><b>من دخلكِ الحالي</b><p>مو لازم رأس مال كبير… البداية من دخلكِ.</p></div>
+    <div><i>3</i><b>تختارين موعدكِ</b><p>اختاري اليوم اللي تقدرين تفرّغين فيه ساعة لنفسكِ.</p></div>
+    <div><i>4</i><b>مجانية بالكامل</b><p>بدون أي رسوم أو التزامات.</p></div>
+  </div>
+  <p>اختاري الموعد، واكتبي اسمكِ وإيميلكِ وجوالكِ… ويوصلكِ رابط الدخول.</p>
+  <div class="formbox"><iframe src="https://event.webinarjam.com/register/2/pkzv17fm/form-embed" title="التسجيل في الورشة" loading="lazy"></iframe></div>
+  <p class="note">جهّزي ورقة وقلم، ورقم تقريبي لدخلكِ ومصاريفكِ.</p>
+</section>
+
+<!-- الأسئلة -->
+<section class="card faq">
+  <h2>أسئلة متكررة</h2>
+  <details><summary>هل الورشة مجانية فعلًا؟</summary><p>إيه، مجانية بالكامل وبدون أي التزام.</p></details>
+  <details><summary>متى الورشة؟</summary><p>تختارين من 3 مواعيد قريبة وقت التسجيل، كلها الساعة 8 مساءً بتوقيت السعودية. اختاري اليوم اللي تقدرين تحضرين فيه لين النهاية.</p></details>
+  <details><summary>وش أحتاج عشان أدخل؟</summary><p>جوالكِ أو لابتوبكِ وإنترنت. رابط الدخول يوصلكِ قبل الموعد.</p></details>
+  <details><summary>هل فيها بيع؟</summary><p>في آخر الورشة أعرّف ببرنامج «ماراثون أول 100 ألف ر.س في سنة» لمن تبي متابعة، والقرار لكِ. المحتوى نفسه يفيدكِ في الحالتين.</p></details>
+  <details><summary>وش أجهّز قبلها؟</summary><p>ورقة وقلم، ورقم تقريبي لدخلكِ ومصاريفكِ.</p></details>
+</section>
+
+<section class="dark close" style="margin-top:16px">
+  <h2>بعد سنة من اليوم بتكونين استلمتي 12 راتب جديد… كم منها بيبقى لكِ؟</h2>
+  <p style="opacity:.85;margin-bottom:18px">القرار اللي تتخذينه اليوم هو اللي يحدد الجواب.</p>
+  <a class="btn" href="#seat">احجزي مقعدكِ المجاني ←</a>
+</section>
+
+<footer>© بثينة الماجد · سما النخبة للتدريب</footer>
+</div>
+<script>
+(function(){var t=document.querySelectorAll('#tabs a'),ids=[].map.call(t,function(a){return a.getAttribute('href').slice(1)});
+function on(){var y=window.scrollY+140,cur=ids[0];ids.forEach(function(id){var e=document.getElementById(id);if(e&&e.offsetTop<=y)cur=id});t.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)})}
+window.addEventListener('scroll',on,{passive:true});on();})();
+</script>
+</body>
+</html>
