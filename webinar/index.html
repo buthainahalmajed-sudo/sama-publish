@@ -215,7 +215,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0 40px}
 <section class="card" id="stories">
   <span class="step"><i>4 من 6</i> قصصهن</span>
   <h2>بدأوا من نفس مكانكِ… <em>وهذا اللي تغيّر</em></h2>
-  <button class="yt" data-id="7NJNoGsq3VI" aria-label="شغّلي فيديو فاطمة خليل"><img src="https://i.ytimg.com/vi/7NJNoGsq3VI/hqdefault.jpg" alt="فاطمة خليل" loading="lazy"><span class="cap"><img class="av" src="fatima.png" alt="فاطمة خليل"><span><b>فاطمة خليل</b><small>متقاعدة مبكرًا · من متدربات الماراثون</small></span></span></button>
+  <div class="yt fv" role="button" aria-label="شغّلي فيديو فاطمة خليل"><img src="fatima-poster.jpg" alt="فاطمة خليل" loading="lazy"><span class="cap"><img class="av" src="fatima.png" alt="فاطمة خليل"><span><b>فاطمة خليل</b><small>متقاعدة مبكرًا · من متدربات الماراثون · 5 دقائق</small></span></span></div>
   <div class="quote">أول شهر راقبت مصروفي انصدمت… كنت أصرف أكثر من دخلي. اليوم ديني نزل من 20 ألف إلى 5 آلاف. لو تسأليني عن التجربة بكلمة وحدة؟ <strong>وضوح… كأن غطاء انشال عن عيوني.</strong><span class="who"><img class="av2" src="fatima.png" alt="">فاطمة خليل · متدربة في الماراثون</span></div>
   <div class="quote g">أكبر تغيير صار معي ما كان رقم في الحساب، كان راحتي النفسية. قبل كنت عايشة بتوتر على طول من الديون والالتزامات، وكنت أحس إن المال ضدي. <strong>اليوم فهمت المال… واختفى القلق.</strong><span class="who">متدربة في الماراثون</span></div>
   <div class="quote g">أكثر شي فرق معي إني ما دخلت كذا… دخلت بخطة. <strong>وأول مرة أحس فلوسي فعلًا قاعدة تشتغل لي.</strong><span class="who">متدربة في الماراثون</span></div>
@@ -300,6 +300,7 @@ document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',
  window.addEventListener('scroll',sticky,{passive:true});sticky();
  setTimeout(function(){if(!f.src)f.src=f.dataset.src;},2500);
 })();
+document.querySelectorAll('.fv').forEach(function(b){b.addEventListener('click',function(){if(b.querySelector('video'))return;var v=document.createElement('video');v.src='fatima.mp4';v.controls=true;v.autoplay=true;v.playsInline=true;v.style.cssText='position:absolute;inset:0;width:100%;height:100%;background:#000';b.appendChild(v);b.classList.add('playing');v.play();});});
 </script>
 </body>
 </html>
