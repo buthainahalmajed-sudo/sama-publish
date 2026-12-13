@@ -64,6 +64,12 @@ h2 em{font-style:normal;color:var(--gold3)}
 .vid .play{flex:none;width:46px;height:46px;border-radius:999px;background:linear-gradient(135deg,var(--gold1),var(--gold3));display:grid;place-items:center;font-size:18px}
 .vid b{font-family:"Noto Kufi Arabic";display:block}
 .vid small{opacity:.75}
+.yt{position:relative;display:block;border-radius:20px;overflow:hidden;margin-bottom:12px;background:#111;aspect-ratio:16/9;cursor:pointer;border:0;width:100%;padding:0}
+.yt img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
+.yt .cap{position:absolute;inset:auto 0 0 0;padding:14px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;text-align:right;display:flex;align-items:center;gap:12px}
+.yt .cap b{font-family:"Noto Kufi Arabic";display:block}.yt .cap small{opacity:.8}
+.yt .play{flex:none;width:52px;height:52px;border-radius:999px;background:linear-gradient(135deg,var(--gold1),var(--gold3));display:grid;place-items:center;font-size:20px;color:#fff}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .quote{background:#fff;border-radius:18px;padding:16px 18px;border-right:4px solid var(--gold2);margin-bottom:12px;font-size:15.5px}
 .quote.g{background:var(--green);border-right-color:#7cb48b}
 .quote .who{display:block;color:var(--muted);font-size:13px;margin-top:6px}
@@ -174,11 +180,11 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0 40px}
 <section class="card" id="stories">
   <span class="step"><i>5 من 7</i> قصصهن</span>
   <h2>بدأوا من نفس مكانكِ… <em>وهذا اللي تغيّر</em></h2>
-  <a class="vid" href="https://youtu.be/7NJNoGsq3VI" target="_blank" rel="noopener"><span class="play">▶</span><span><b>فاطمة خليل</b><small>متقاعدة مبكرًا · من متدربات الماراثون</small></span></a>
+  <button class="yt" data-id="7NJNoGsq3VI" aria-label="شغّلي فيديو فاطمة خليل"><img src="https://i.ytimg.com/vi/7NJNoGsq3VI/hqdefault.jpg" alt="فاطمة خليل" loading="lazy"><span class="cap"><span class="play">▶</span><span><b>فاطمة خليل</b><small>متقاعدة مبكرًا · من متدربات الماراثون</small></span></span></button>
   <div class="quote">أول شهر راقبت مصروفي انصدمت… كنت أصرف أكثر من دخلي. اليوم ديني نزل من 20 ألف إلى 5 آلاف. لو تسأليني عن التجربة بكلمة وحدة؟ <strong>وضوح… كأن غطاء انشال عن عيوني.</strong><span class="who">فاطمة خليل · متدربة في الماراثون</span></div>
   <div class="quote g">أكبر تغيير صار معي ما كان رقم في الحساب، كان راحتي النفسية. قبل كنت عايشة بتوتر على طول من الديون والالتزامات، وكنت أحس إن المال ضدي. <strong>اليوم فهمت المال… واختفى القلق.</strong><span class="who">متدربة في الماراثون</span></div>
   <div class="quote g">أكثر شي فرق معي إني ما دخلت كذا… دخلت بخطة. <strong>وأول مرة أحس فلوسي فعلًا قاعدة تشتغل لي.</strong><span class="who">متدربة في الماراثون</span></div>
-  <a class="vid" href="https://youtu.be/xN_mO5PcFno" target="_blank" rel="noopener"><span class="play">▶</span><span><b>الكوتش نهى</b><small>شهادتها عن منهجية بثينة</small></span></a>
+  <button class="yt" data-id="xN_mO5PcFno" aria-label="شغّلي فيديو الكوتش نهى"><img src="https://i.ytimg.com/vi/xN_mO5PcFno/hqdefault.jpg" alt="الكوتش نهى" loading="lazy"><span class="cap"><span class="play">▶</span><span><b>الكوتش نهى</b><small>شهادتها عن منهجية بثينة</small></span></span></button>
   <p class="disc">تجارب شخصية، والنتائج تختلف من وحدة لثانية حسب التطبيق. الأسماء مخفية إلا بموافقة صاحبتها.</p>
   <a class="next" href="#about">طيب… مين بثينة؟</a>
 </section>
@@ -236,6 +242,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0 40px}
 (function(){var t=document.querySelectorAll('#tabs a'),ids=[].map.call(t,function(a){return a.getAttribute('href').slice(1)});
 function on(){var y=window.scrollY+140,cur=ids[0];ids.forEach(function(id){var e=document.getElementById(id);if(e&&e.offsetTop<=y)cur=id});t.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)})}
 window.addEventListener('scroll',on,{passive:true});on();})();
+document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',function(){if(b.querySelector('iframe'))return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0&playsinline=1';f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;b.appendChild(f);});});
 </script>
 </body>
 </html>
