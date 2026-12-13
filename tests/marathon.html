@@ -62,7 +62,7 @@ document.querySelectorAll('[data-t]').forEach(function(a){try{if(localStorage.ge
 try{me=JSON.parse(localStorage.getItem("sama_me")||"{}")}catch(e){}
 function apply(){var ok=me.email;document.getElementById("me").style.display=ok?"none":"";var hi=document.getElementById("hi");hi.style.display=ok?"":"none";
  if(ok)hi.innerHTML="أهلًا "+(me.name||"")+" 🤍 · <a href='#' id='chg'>تغيير البيانات</a>";
- var q=ok?("?first_name="+encodeURIComponent(me.name||"")+"&name="+encodeURIComponent(me.name||"")+"&email="+encodeURIComponent(me.email)):"";
+ var q=ok?("?full_name="+encodeURIComponent(me.name||"")+"&name="+encodeURIComponent(me.name||"")+"&email="+encodeURIComponent(me.email)):"";
  document.getElementById("upd").href=U+q;
  var c=document.getElementById("chg");if(c)c.onclick=function(e){e.preventDefault();document.getElementById("mn").value=me.name||"";document.getElementById("mm").value=me.email||"";me={};apply();};}
 document.getElementById("save").onclick=function(){var n=document.getElementById("mn").value.trim(),m=document.getElementById("mm").value.trim();
