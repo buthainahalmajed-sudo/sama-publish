@@ -31,6 +31,15 @@
     <p class="note" style="margin-top:8px">شوفي الشرح أول (دقيقة ونص)، وبعدها ابدئي من الأيقونات.</p>
   </section>
 
+  <section class="card" id="me" style="margin-top:16px">
+    <h2 style="margin-top:0">مرة وحدة بس: مين أنتِ؟</h2>
+    <p class="sub" style="margin:0">نحفظها في جوالك، وتنعبّى لك تلقائيًا في كل اختبار وكل تحديث.</p>
+    <label for="mn">الاسم</label><input class="field" id="mn" autocomplete="name">
+    <label for="mm">الإيميل اللي اشتركتِ فيه</label><input class="field" id="mm" type="email" dir="ltr" autocomplete="email">
+    <button class="btn" id="save" type="button">حفظ</button>
+  </section>
+  <p class="note" id="hi" style="display:none;text-align:center;margin-top:16px"></p>
+
   <p class="sec">① اختبارات تعرّفك على نفسك · مرة وحدة بس</p>
   <div class="icons">
     <a class="ic" href="personal.html?m=1" data-t="personal"><span class="e">🧭</span><b>البوصلة الشخصية</b><small>أسلوبك مع المال · ٨ دقائق</small></a>
@@ -40,7 +49,7 @@
 
   <p class="sec">② تحديث تقدّمك · كل شهر يوم ١، وكل ما صار عندك جديد</p>
   <div class="icons">
-    <a class="ic wide" href="https://api.leadconnectorhq.com/widget/survey/DKuF1LDAVpQITuKH936L"><span class="e">📝</span><span><b>حدّثي تقدّمك</b><br><small>رأس مالك، استثماراتك، احتمالك الأفضل… أقل من دقيقة</small></span></a>
+    <a class="ic wide" id="upd" href="https://api.leadconnectorhq.com/widget/survey/DKuF1LDAVpQITuKH936L"><span class="e">📝</span><span><b>حدّثي تقدّمك</b><br><small>رأس مالك، استثماراتك، احتمالك الأفضل… أقل من دقيقة</small></span></a>
   </div>
 
   <p class="note" style="text-align:center">اكتبي دائمًا الإيميل اللي اشتركتِ فيه في الماراثون، عشان يوصل كل شي لملفك عند الكوتش بثينة.</p>
@@ -48,6 +57,18 @@
 </main>
 <script>
 document.querySelectorAll('[data-t]').forEach(function(a){try{if(localStorage.getItem('sama_test_'+a.dataset.t)){var s=document.createElement('span');s.className='done';s.textContent='✓ خلصتيه';a.appendChild(s);}}catch(e){}});
+
+(function(){var U="https://api.leadconnectorhq.com/widget/survey/DKuF1LDAVpQITuKH936L",me={};
+try{me=JSON.parse(localStorage.getItem("sama_me")||"{}")}catch(e){}
+function apply(){var ok=me.email;document.getElementById("me").style.display=ok?"none":"";var hi=document.getElementById("hi");hi.style.display=ok?"":"none";
+ if(ok)hi.innerHTML="أهلًا "+(me.name||"")+" 🤍 · <a href='#' id='chg'>تغيير البيانات</a>";
+ var q=ok?("?first_name="+encodeURIComponent(me.name||"")+"&name="+encodeURIComponent(me.name||"")+"&email="+encodeURIComponent(me.email)):"";
+ document.getElementById("upd").href=U+q;
+ var c=document.getElementById("chg");if(c)c.onclick=function(e){e.preventDefault();document.getElementById("mn").value=me.name||"";document.getElementById("mm").value=me.email||"";me={};apply();};}
+document.getElementById("save").onclick=function(){var n=document.getElementById("mn").value.trim(),m=document.getElementById("mm").value.trim();
+ if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){alert;document.getElementById("mm").focus();return;}
+ me={name:n,email:m};try{localStorage.setItem("sama_me",JSON.stringify(me))}catch(e){}apply();};
+apply();})();
 </script>
 </body>
 </html>

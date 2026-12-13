@@ -12,6 +12,7 @@
   $("tag").textContent = T.tag; $("h1").innerHTML = T.h1; $("leadp").textContent = T.lead;
   $("introp").textContent = T.intro; $("note").textContent = T.note;
   $("lt").textContent = trainee ? "آخر خطوة: اكتبي بياناتك" : T.leadTitle;
+  try { var me = JSON.parse(localStorage.getItem("sama_me") || "{}"); if (me.name) $("fn").value = me.name; if (me.email) $("fe").value = me.email; } catch (x) {}
   $("ltx").textContent = trainee ? "اكتبي الإيميل اللي اشتركتِ فيه في الماراثون، عشان توصل نتيجتك لملفك عند الكوتش." : T.leadText;
 
   function render() {
@@ -38,6 +39,7 @@
   $("form").onsubmit = function (e) {
     e.preventDefault();
     var name = $("fn").value.trim(), email = $("fe").value.trim(), phone = $("fp").value.trim();
+    try { if (trainee && email) localStorage.setItem("sama_me", JSON.stringify({ name: name, email: email })); } catch (x) {}
     if (!name || !/^\S+@\S+\.\S+$/.test(email)) { $("err").textContent = "اكتبي اسمك وإيميل صحيح."; return; }
     var r = T.score(a), c = T.coach(r);
     var body = { kind: "test", test: T.id, title: T.title, name: name, email: email, phone: phone, src: src, trainee: trainee, cm: c.cm, cs: c.cs, sc: c.sc, answers: a.join(","), at: new Date().toISOString() };
