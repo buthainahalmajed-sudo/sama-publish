@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>البوصلة الشخصية | بثينة الماجد</title>
+<meta name="description" content="اختبار يكشف أسلوبك مع المال ونقاط قوتك وأول خطوة تناسبك.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <section id="intro" class="card">
+    <div class="tag" id="tag"></div>
+    <h1 id="h1"></h1>
+    <p class="lead" id="leadp"></p>
+    <p id="introp"></p>
+    <button class="btn" id="start" type="button">ابدئي الاختبار</button>
+    <p class="note" id="note"></p>
+  </section>
+  <section id="quiz" class="card hidden">
+    <div class="progress"><div id="bar"></div></div>
+    <div class="count" id="count"></div>
+    <h2 id="qtext"></h2>
+    <div class="opts" id="opts"></div>
+    <button class="back" id="back" type="button">رجوع</button>
+  </section>
+  <section id="lead" class="card hidden">
+    <div class="tag">خلصتِ ✓</div>
+    <h2 id="lt"></h2>
+    <p id="ltx"></p>
+    <form id="form" novalidate>
+      <label for="fn">الاسم</label><input class="field" id="fn" autocomplete="name" required>
+      <label for="fe">الإيميل</label><input class="field" id="fe" type="email" autocomplete="email" dir="ltr" required>
+      <label for="fp">الجوال (اختياري)</label><input class="field" id="fp" type="tel" autocomplete="tel" dir="ltr" placeholder="05xxxxxxxx">
+      <p id="err" style="color:#D6432F;font-size:15px;margin:8px 0 0"></p>
+      <button class="btn" type="submit">اعرضي نتيجتي</button>
+    </form>
+  </section>
+  <section id="out" class="card hidden"></section>
+  <footer>@buthainah_almajed</footer>
+</main>
+<script src="../compass/data.js"></script>
+<script src="data-personal.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
