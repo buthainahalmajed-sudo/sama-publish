@@ -69,6 +69,10 @@ h2 em{font-style:normal;color:var(--gold3)}
 .yt .cap{position:absolute;inset:auto 0 0 0;padding:14px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;text-align:right;display:flex;align-items:center;gap:12px}
 .yt .cap b{font-family:"Noto Kufi Arabic";display:block}.yt .cap small{opacity:.8}
 .yt .play{flex:none;width:52px;height:52px;border-radius:999px;background:linear-gradient(135deg,var(--gold1),var(--gold3));display:grid;place-items:center;font-size:20px;color:#fff}
+.yt .cap .av{width:58px;height:58px;border-radius:999px;border:2px solid var(--gold1);object-fit:cover;flex:none;opacity:1}
+.yt::after{content:"▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:999px;background:linear-gradient(135deg,var(--gold1),var(--gold3));color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.yt.playing::after{display:none}
+.av2{width:30px;height:30px;border-radius:999px;object-fit:cover;vertical-align:middle;margin-left:8px;border:1.5px solid var(--gold2)}
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .quote{background:#fff;border-radius:18px;padding:16px 18px;border-right:4px solid var(--gold2);margin-bottom:12px;font-size:15.5px}
 .quote.g{background:var(--green);border-right-color:#7cb48b}
@@ -146,7 +150,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0 40px}
   <a class="btn js-open" href="#seat">احجزي مقعدكِ المجاني ←</a>
   <p class="note">التسجيل يأخذ 20 ثانية · يوصلكِ رابط الدخول على الإيميل والواتساب</p>
   <div class="gift">🎁 <b>هدية الحضور:</b> دورة «كيف أكون مغناطيس للمال»، تنرسل لكِ في آخر الورشة. خليكِ معنا لين النهاية عشان توصلكِ.</div>
-  <blockquote class="mini">«أول شهر راقبت مصروفي انصدمت… اليوم ديني نزل من 20 ألف إلى 5 آلاف.»<span>فاطمة خليل · من متدربات الماراثون</span></blockquote>
+  <blockquote class="mini">«أول شهر راقبت مصروفي انصدمت… اليوم ديني نزل من 20 ألف إلى 5 آلاف.»<span><img class="av2" src="fatima.png" alt="">فاطمة خليل · من متدربات الماراثون</span></blockquote>
   <p class="intro">لكل امرأة في السعودية تبي تبني أمانها المالي.<br>معي بترسمين خارطتكِ من 3 مراحل: توقفين تسرّب المال، وتبنين رأس مالكِ، وتبدئين تستثمرينه بخطوات واضحة ومدروسة.</p>
 </header>
 
@@ -209,11 +213,11 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0 40px}
 <section class="card" id="stories">
   <span class="step"><i>4 من 6</i> قصصهن</span>
   <h2>بدأوا من نفس مكانكِ… <em>وهذا اللي تغيّر</em></h2>
-  <button class="yt" data-id="7NJNoGsq3VI" aria-label="شغّلي فيديو فاطمة خليل"><img src="https://i.ytimg.com/vi/7NJNoGsq3VI/hqdefault.jpg" alt="فاطمة خليل" loading="lazy"><span class="cap"><span class="play">▶</span><span><b>فاطمة خليل</b><small>متقاعدة مبكرًا · من متدربات الماراثون</small></span></span></button>
-  <div class="quote">أول شهر راقبت مصروفي انصدمت… كنت أصرف أكثر من دخلي. اليوم ديني نزل من 20 ألف إلى 5 آلاف. لو تسأليني عن التجربة بكلمة وحدة؟ <strong>وضوح… كأن غطاء انشال عن عيوني.</strong><span class="who">فاطمة خليل · متدربة في الماراثون</span></div>
+  <button class="yt" data-id="7NJNoGsq3VI" aria-label="شغّلي فيديو فاطمة خليل"><img src="https://i.ytimg.com/vi/7NJNoGsq3VI/hqdefault.jpg" alt="فاطمة خليل" loading="lazy"><span class="cap"><img class="av" src="fatima.png" alt="فاطمة خليل"><span><b>فاطمة خليل</b><small>متقاعدة مبكرًا · من متدربات الماراثون</small></span></span></button>
+  <div class="quote">أول شهر راقبت مصروفي انصدمت… كنت أصرف أكثر من دخلي. اليوم ديني نزل من 20 ألف إلى 5 آلاف. لو تسأليني عن التجربة بكلمة وحدة؟ <strong>وضوح… كأن غطاء انشال عن عيوني.</strong><span class="who"><img class="av2" src="fatima.png" alt="">فاطمة خليل · متدربة في الماراثون</span></div>
   <div class="quote g">أكبر تغيير صار معي ما كان رقم في الحساب، كان راحتي النفسية. قبل كنت عايشة بتوتر على طول من الديون والالتزامات، وكنت أحس إن المال ضدي. <strong>اليوم فهمت المال… واختفى القلق.</strong><span class="who">متدربة في الماراثون</span></div>
   <div class="quote g">أكثر شي فرق معي إني ما دخلت كذا… دخلت بخطة. <strong>وأول مرة أحس فلوسي فعلًا قاعدة تشتغل لي.</strong><span class="who">متدربة في الماراثون</span></div>
-  <button class="yt" data-id="xN_mO5PcFno" aria-label="شغّلي فيديو الكوتش نهى"><img src="https://i.ytimg.com/vi/xN_mO5PcFno/hqdefault.jpg" alt="الكوتش نهى" loading="lazy"><span class="cap"><span class="play">▶</span><span><b>الكوتش نهى</b><small>شهادتها عن منهجية بثينة</small></span></span></button>
+  <button class="yt" data-id="xN_mO5PcFno" aria-label="شغّلي فيديو الكوتش نهى"><img src="https://i.ytimg.com/vi/xN_mO5PcFno/hqdefault.jpg" alt="الكوتش نهى" loading="lazy"><span class="cap"><img class="av" src="noha.png" alt="الكوتش نهى"><span><b>الكوتش نهى</b><small>شهادتها عن منهجية بثينة</small></span></span></button>
   <p class="disc">تجارب شخصية، والنتائج تختلف من وحدة لثانية حسب التطبيق. الأسماء مخفية إلا بموافقة صاحبتها.</p>
   <a class="next" href="#about">طيب… مين بثينة؟</a>
 </section>
@@ -224,7 +228,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0 40px}
   <div class="about">
     <img src="https://files.leadconnectorhq.com/file/6b01f39ed50d9db7964ecdd2/ws28-buthainah.webp" alt="بثينة الماجد">
     <div><h2 style="margin:0">بثينة الماجد</h2><p style="color:var(--muted)">مؤسِّسة «سما النخبة للتدريب» · صاحبة منهجية 3I's</p>
-    <ul class="checks"><li>مستشارة مالية معتمدة من الغرفة التجارية</li><li>أكثر من 10 سنوات خبرة في الاستثمار: الذهب والعقار والأسهم السعودية</li><li>خبرة مهنية في كبرى الجهات في المملكة</li></ul></div>
+    <ul class="checks"><li>مستشارة معتمدة من الغرفة التجارية</li><li>أكثر من 10 سنوات خبرة في الاستثمار: الذهب والعقار والأسهم السعودية</li><li>خبرة مهنية في كبرى الجهات في المملكة</li></ul></div>
   </div>
   <p style="margin-top:14px">أعرف إن بناء رأس المال مو مجرد أرقام… هو حلم كل وحدة تتعب وتبي تشوف ثمرة تعبها. ومن تجربتي الشخصية بسّطت الطريق في خطوات واضحة، وبشاركها معكِ في الورشة.</p>
   <div class="fit">
@@ -280,7 +284,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0 40px}
 (function(){var t=document.querySelectorAll('#tabs a'),ids=[].map.call(t,function(a){return a.getAttribute('href').slice(1)});
 function on(){var y=window.scrollY+140,cur=ids[0];ids.forEach(function(id){var e=document.getElementById(id);if(e&&e.offsetTop<=y)cur=id});t.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)})}
 window.addEventListener('scroll',on,{passive:true});on();})();
-document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',function(){if(b.querySelector('iframe'))return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0&playsinline=1';f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;b.appendChild(f);});});
+document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',function(){if(b.querySelector('iframe'))return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0&playsinline=1';f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;b.appendChild(f);b.classList.add('playing');});});
 
 (function(){
  var m=document.getElementById('reg'),f=document.getElementById('wjf');
