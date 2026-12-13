@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نظام متابعة الماراثون | سما النخبة</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.icons{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.ic{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;background:var(--white);border:2px solid var(--cream);border-radius:20px;padding:20px 10px 16px;text-decoration:none;color:var(--brown);box-shadow:0 6px 18px rgba(51,32,15,.06);min-height:150px}
+.ic:hover{border-color:var(--yellow)}
+.ic .e{font-size:40px;line-height:1;width:72px;height:72px;border-radius:22px;background:var(--cream);display:grid;place-items:center}
+.ic b{font-size:17px;line-height:1.35}
+.ic small{font-size:13px;opacity:.7}
+.ic.wide{grid-column:1/-1;flex-direction:row;justify-content:flex-start;text-align:right;gap:14px;background:var(--brown);color:var(--white);border-color:var(--brown);min-height:auto;padding:16px}
+.ic.wide .e{background:var(--yellow)}
+.ic.wide small{opacity:.85}
+.done{position:absolute;top:10px;left:10px;background:#2f8a4c;color:#fff;font-size:12px;font-weight:700;border-radius:99px;padding:2px 9px}
+.sec{font-weight:700;font-size:15px;opacity:.75;margin:22px 4px 0}
+.vid{border-radius:18px;overflow:hidden;background:#000;margin-top:14px}
+.vid video{width:100%;display:block;max-height:70vh;background:#000}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="card">
+    <div class="tag">ماراثون أول 100 ألف ريال</div>
+    <h1>نظام <span class="hl">متابعتك</span></h1>
+    <p class="lead" style="margin:0">كل اللي تحتاجينه في مكان واحد.</p>
+    <div class="vid"><video controls playsinline preload="none" poster="sharh.jpg" src="sharh.mp4"></video></div>
+    <p class="note" style="margin-top:8px">شوفي الشرح أول (دقيقة ونص)، وبعدها ابدئي من الأيقونات.</p>
+  </section>
+
+  <p class="sec">① اختبارات تعرّفك على نفسك · مرة وحدة بس</p>
+  <div class="icons">
+    <a class="ic" href="personal.html?m=1" data-t="personal"><span class="e">🧭</span><b>البوصلة الشخصية</b><small>أسلوبك مع المال · ٨ دقائق</small></a>
+    <a class="ic" href="stage.html?m=1" data-t="stage"><span class="e">📈</span><b>المرحلة الاستثمارية</b><small>جاهزيتك وخطوتك الجاية · ٥ دقائق</small></a>
+    <a class="ic" href="project.html?m=1" data-t="project" style="grid-column:1/-1"><span class="e">💡</span><b>بوصلة المشروع الواقعي</b><small>المشروع اللي يناسب طاقتك ووقتك · ٣ دقائق</small></a>
+  </div>
+
+  <p class="sec">② تحديث تقدّمك · كل شهر يوم ١، وكل ما صار عندك جديد</p>
+  <div class="icons">
+    <a class="ic wide" href="https://api.leadconnectorhq.com/widget/survey/DKuF1LDAVpQITuKH936L"><span class="e">📝</span><span><b>حدّثي تقدّمك</b><br><small>رأس مالك، استثماراتك، احتمالك الأفضل… أقل من دقيقة</small></span></a>
+  </div>
+
+  <p class="note" style="text-align:center">اكتبي دائمًا الإيميل اللي اشتركتِ فيه في الماراثون، عشان يوصل كل شي لملفك عند الكوتش بثينة.</p>
+  <footer>@buthainah_almajed</footer>
+</main>
+<script>
+document.querySelectorAll('[data-t]').forEach(function(a){try{if(localStorage.getItem('sama_test_'+a.dataset.t)){var s=document.createElement('span');s.className='done';s.textContent='✓ خلصتيه';a.appendChild(s);}}catch(e){}});
+</script>
+</body>
+</html>
