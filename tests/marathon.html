@@ -19,6 +19,12 @@
 .sec{font-weight:700;font-size:15px;opacity:.75;margin:22px 4px 0}
 .vid{border-radius:18px;overflow:hidden;background:#000;margin-top:14px}
 .vid video{width:100%;display:block;max-height:46vh;background:#000}
+.rule{background:var(--brown);color:var(--white);border-radius:20px;padding:20px 18px;margin-top:16px}
+.rule h2{margin:0 0 4px;font-size:21px}.rule p{margin:0 0 10px;font-size:15px;opacity:.9}
+.rule ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rule li{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.08);border-radius:14px;padding:10px 12px;font-size:15.5px}
+.rule li b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--yellow);color:var(--brown);display:grid;place-items:center}
+.rule .warn{margin-top:10px;background:var(--red);border-radius:12px;padding:9px 12px;font-size:14.5px;font-weight:700}
 </style>
 </head>
 <body>
@@ -39,6 +45,18 @@
     <button class="btn" id="save" type="button">حفظ</button>
   </section>
   <p class="note" id="hi" style="display:none;text-align:center;margin-top:16px"></p>
+
+  <section class="rule" aria-labelledby="ruleT">
+    <h2 id="ruleT">قاعدة الاستثمار في الماراثون 🔒</h2>
+    <p>استثمارك يمشي على خطتك من الكوتش بثينة، مو على اجتهاد شخصي. هذا اللي يحمي فلوسك ويخلّينا نتابعك صح.</p>
+    <ol>
+      <li><b>١</b><span>بلّغي الكوتش برقم المبلغ اللي عندك (من «حدّثي تقدّمك» ← رأس مالي).</span></li>
+      <li><b>٢</b><span>انتظري خطتك: وين تحطين كل جزء، وبأي نسبة، ومتى.</span></li>
+      <li><b>٣</b><span>نفّذي اللي في الخطة بس. أي فرصة ثانية تشوفينها، اسألي قبل لا تدخلين.</span></li>
+      <li><b>٤</b><span>سجّلي كل استثمار تنفذينه في «حدّثي تقدّمك»، عشان أتابعه معك.</span></li>
+    </ol>
+    <p class="warn">لا تحطين مبلغ في أي استثمار قبل ما توصلك خطتك.</p>
+  </section>
 
   <p class="sec">① تحديث تقدّمك · كل شهر يوم ١، وكل ما صار عندك جديد</p>
   <div class="icons">
