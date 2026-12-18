@@ -25,6 +25,17 @@
 .rule li{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.08);border-radius:14px;padding:10px 12px;font-size:15.5px}
 .rule li b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--yellow);color:var(--brown);display:grid;place-items:center}
 .rule .warn{margin-top:10px;background:var(--red);border-radius:12px;padding:9px 12px;font-size:14.5px;font-weight:700}
+.guar{background:var(--white);border:3px solid var(--yellow);border-radius:20px;padding:20px 18px;margin-top:16px}
+.guar h2{margin:0 0 6px;font-size:22px}
+.guar .lead2{font-size:16px;margin:0 0 12px}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.goals div{background:var(--cream);border-radius:14px;padding:12px;text-align:center}
+.goals small{display:block;font-size:13px;opacity:.75}
+.goals b{display:block;font-size:22px;margin:2px 0}
+.conds{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.conds li{display:flex;gap:8px;align-items:flex-start;font-size:15.5px}
+.conds li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:#2f8a4c;color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
+.guar .fine{font-size:13.5px;opacity:.75;margin:12px 0 0}
 </style>
 </head>
 <body>
@@ -60,12 +71,25 @@
       <li><b>٥</b><span>سجّلي كل استثمار تنفذينه في «حدّثي تقدّمك»، عشان أتابعه معك.</span></li>
     </ol>
     <p class="warn">لا تحطين مبلغ في أي استثمار قبل ما توصلك خطتك.</p>
-    <div style="margin-top:12px;background:rgba(255,255,255,.1);border-radius:14px;padding:12px 14px;font-size:15px">
-      <b style="color:var(--yellow)">🛡️ الضمان</b><br>
-      إذا التزمتِ بالتطبيق وما وصلتِ لهدفك خلال سنة، تاخذين سنة إضافية مجانًا.<br>
-      هدفك: <b>100,000 ر.س</b> إذا رأس مالك 50,000 ر.س فأكثر، أو <b>3 أضعاف اشتراكك (11,250 ر.س)</b> إذا رأس مالك أقل.<br>
-      الشرط: تمشين على الخطوات الخمس بالترتيب، وتحدّثين تقدّمك كل شهر.
+  </section>
+  <section class="guar" aria-labelledby="gT">
+    <h2 id="gT">🛡️ ضمان الماراثون</h2>
+    <p class="lead2">إذا التزمتِ بكل الشروط تحت وما وصلتِ لهدفك خلال سنة، تاخذين <b>سنة إضافية مجانًا</b>.</p>
+    <div class="goals">
+      <div><small>رأس مالك 50,000 ر.س فأكثر</small><b>100,000 ر.س</b><small>هدفك</small></div>
+      <div><small>رأس مالك أقل من 50,000 ر.س</small><b>11,250 ر.س</b><small>3 أضعاف اشتراكك</small></div>
     </div>
+    <p style="margin:0 0 8px;font-weight:700">شروط الضمان (لازم تنطبق كلها):</p>
+    <ul class="conds">
+      <li>اشتغلتِ على معتقدك المعيق عن المال وحدّثتيني فيه</li>
+      <li>بلّغتِ الكوتش برقم رأس مالك</li>
+      <li>استلمتِ خطتك وطبّقتيها وناقشتي الكوتش فيها</li>
+      <li>ما استثمرتِ في شي خارج خطتك بدون ما ترجعين للكوتش</li>
+      <li>حدّدتِ مصادر دخلك حسب احتمالك الأفضل</li>
+      <li>حدّثتِ تقدّمك كل شهر في «حدّثي تقدّمك»</li>
+      <li>اشتغلتِ بجدية طول السنة</li>
+    </ul>
+    <p class="fine">الضمان سنة إضافية في الماراثون، مو استرجاع مبلغ. والهدف يتحدد حسب رأس المال اللي بلّغتِ فيه الكوتش.</p>
   </section>
 
   <p class="sec">① تحديث تقدّمك · كل شهر يوم ١، وكل ما صار عندك جديد</p>
